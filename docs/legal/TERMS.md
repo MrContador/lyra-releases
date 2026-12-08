@@ -12,7 +12,7 @@ A Lyra é um cliente de desktop para trabalhar com agentes, modelos e ferramenta
 
 ## Licença e disponibilidade
 
-O código aberto é distribuído sob a licença [Apache 2.0](../../LICENSE). A Lyra pode mudar, ficar indisponível ou conter falhas. Faça cópias de segurança dos dados importantes antes de executar tarefas que alterem arquivos ou serviços externos.
+O código aberto é distribuído sob a licença [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). A Lyra pode mudar, ficar indisponível ou conter falhas. Faça cópias de segurança dos dados importantes antes de executar tarefas que alterem arquivos ou serviços externos.
 
 ## Relatar problemas
 
