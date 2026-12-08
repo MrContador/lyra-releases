@@ -18,5 +18,5 @@ Você pode editar ou apagar instruções personalizadas e preferências nas conf
 
 ## Contato
 
-Para dúvidas de privacidade, abra uma [issue no repositório da Lyra](https://github.com/MrContador/lyra/issues) sem publicar dados sensíveis. Para um assunto privado, use um canal privado disponibilizado pelo mantenedor no repositório.
+Para dúvidas de privacidade, abra uma [issue no repositório público da Lyra](https://github.com/MrContador/lyra-releases/issues) sem publicar dados sensíveis. Para um assunto privado, use um canal privado disponibilizado pelo mantenedor no repositório.
 
