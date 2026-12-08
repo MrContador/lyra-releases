@@ -16,5 +16,5 @@ O código aberto é distribuído sob a licença [Apache 2.0](https://www.apache.
 
 ## Relatar problemas
 
-Abra uma [issue no repositório da Lyra](https://github.com/MrContador/lyra/issues) para relatar um problema ou sugerir uma melhoria. Não inclua chaves, tokens, senhas ou dados privados na issue.
+Abra uma [issue no repositório público da Lyra](https://github.com/MrContador/lyra-releases/issues) para relatar um problema ou sugerir uma melhoria. Não inclua chaves, tokens, senhas ou dados privados na issue.
 
